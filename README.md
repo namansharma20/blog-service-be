@@ -32,7 +32,7 @@ A FastAPI-based backend service for a blog application with user management, pos
 
 ### 1. Clone the repository
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/namansharma20/blog-service-be.git
 cd blog-service-be
 ```
 
